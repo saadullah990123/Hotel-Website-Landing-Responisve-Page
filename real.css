@@ -1,0 +1,802 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.carousel-item {
+    height: 100vh;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.carousel-caption {
+    position: absolute;
+    left: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: left;
+    right: auto;
+    max-width: 400px;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+}
+.wi{
+    display: none;
+      transition: 0.5s ease-in-out;
+      width: 150px;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+}
+a.nav-link.move{
+    position: relative;
+}
+
+.nav-link:hover {
+    color: orange !important;
+}
+.commercial:hover .wi{
+    display: block;
+    text-align: center;
+}
+.si{
+    display: none;
+      transition: 0.5s ease-in-out;
+      width: 150px;
+      position: absolute;
+      background-color: aliceblue;
+      top: 100%;
+      left: 65%;
+}
+a.nav-link.move{
+    position: relative;
+}
+.commercial:hover .si{
+    display: block;
+    text-align: center;
+}
+.container{
+    background-color: aliceblue;
+}
+.container{
+    height: 200px;
+}
+.row p.fw-bold{
+    position: relative;
+    top: 16px;
+}
+header{
+    width: 100%;
+    height: auto;
+    background-color: rgb(45, 44, 44);
+    color: white;
+}
+h1.one{
+    font-weight: bolder;
+    font-size: 30px;
+}
+h1.one::after{
+    display: block;
+    content: "";
+    background-color: yellow;
+    width: 700px;
+    height: 3px;
+    margin: 5px 0 0 67px;
+}
+@media screen and (max-width:768px) {
+    h1.one::after{
+        width: 320px;
+    }
+}
+@media screen and (max-width:480px) {
+    h1.one::after{
+        width: 270px;
+        margin-left: 7px;
+    }
+}
+p.one{
+    font-size: small;
+}
+p.two{
+    font-size: small;
+}
+header .self{
+    background-color: rgb(178, 178, 31);
+    width: 100%;
+    display: flex;
+  padding-top: 2rem;
+}
+@media screen and (max-width:768px) {
+    .self img{
+        width: 150px;
+    }
+}
+@media screen and (max-width:480px) {
+    .self img{
+        width: 120px;
+    }
+}
+h1.two{
+    text-transform: uppercase;
+}
+@media screen and (max-width:768px) {
+    h1.two{
+        font-size: larger;
+    }
+}
+@media screen and (max-width:480px) {
+    h1.two{
+        font-size: large;
+    }
+}
+.about .fl{
+    display: flex;
+    padding-right: 2rem; 
+}
+@media screen and (max-width:768px) {
+    .about .fl{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:480px) {
+    .about .fl{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:768px) {
+   header .about{
+      padding-left: 2rem;
+    }
+}
+@media screen and (max-width:480px) {
+   header .about{
+      padding-left: 2.5rem;
+    }
+}
+h1.three{
+    text-align: start;
+}
+.fl p.three::after{
+        display: block;
+    content: "";
+    background-color: yellow;
+    width: 700px;
+    height: 3px;
+    margin: 5px 0 0 67px;
+}
+@media screen and (max-width:768px) {
+    .fl p.three::after{
+        margin-left: 10px;
+        width: 300px;
+    }
+}
+@media screen and (max-width:480px) {
+    .fl p.three::after{
+        margin-left: 0px;
+        width: 250px;
+    }
+}
+.fl p.three{
+    width: 90%;
+}
+button.one{
+    width: 130px;
+    height: 30px;
+    border: none;
+    outline: none;
+    background-color: rgb(215, 215, 83);
+    border-radius: 10px 5px; 
+    color: white;
+}
+button.one:hover{
+    border-radius: 20px;
+}
+.info{
+    display: flex;
+    padding-right: 1rem;
+}
+@media screen and (max-width:768px) {
+    .info{
+        flex-direction: column;
+        padding-left: 2rem;
+    }
+}
+@media screen and (max-width:480px) {
+    .info{
+        flex-direction: column;
+        padding-left: 3rem;
+    }
+}
+.info p.four{
+    font-size: smaller;
+    text-align: start;
+}
+.info img{
+    width: 270px;
+    height: 150px;
+    border-radius: 5px 8px 6px 10px;
+}
+@media screen and (max-width:768px) {
+    .info img{
+        width: 220px;
+    }
+}
+@media screen and (max-width:480px) {
+    .info img{
+        width: 180px;
+    }
+}
+.s p.five{
+    font-size: smaller;
+    position: relative;
+    bottom: 2rem;
+    width: 68%;
+}
+@media screen and (max-width:768px) {
+    .s p.five{
+        position: relative;
+        top: 1rem;
+        padding-left: 3rem;
+    }
+}
+@media screen and (max-width:480px) {
+    .s p.five{
+        position: relative;
+        top: 1.5rem;
+        padding-left: 3rem;
+    }
+}
+.logos {
+    display: flex;
+    gap: 3rem;
+}
+@media screen and (max-width: 768px) {
+    .logos {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+}
+@media screen and (max-width: 480px) {
+    .logos {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        margin-top: 2.5rem;
+    }
+}
+.logos .logo {
+    width: 30%;
+    height: 220px;
+    border: 1px solid white;
+    padding-top: 1rem;
+    text-align: center;
+}
+@media screen and (max-width: 768px) {
+    .logos .logo {
+        width: 80%;
+        margin: 0;
+        position: relative;
+        bottom: 1rem;
+    }
+}
+@media screen and (max-width: 480px) {
+    .logos .logo {
+        width: 85%;
+        margin: 0;
+    }
+}
+.logos .logo h2{
+    font-size: medium;
+    padding-top: 17px;
+}
+.logos .logo p{
+    font-size: 10px;
+}
+.logos .logo img:hover{
+    transition: 0.6s;
+    animation: move 2s linear 0s infinite normal;
+}
+@keyframes move{
+    from{
+        transform: rotateY(0deg);
+    }
+    to{
+        transform: rotateY(270deg);
+    }
+}
+section{
+    width: 100%;
+    height: 400px;
+    background-image: url(faisal.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+@media screen and (max-width:768px) {
+    section{
+        height: 610px;
+        margin-top: 2px;
+    }
+}
+@media screen and (max-width:480px) {
+    section{
+        height: 710px;
+        margin-top: 10px;
+    }
+}
+section .faisal{
+    display: flex;
+    padding-right: 1rem;
+    gap: 10rem;
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+@media screen and (max-width:768px) {
+    section .faisal{
+        flex-direction: column;
+        gap: 2rem;
+    }
+}
+section .faisal img{
+    width: 60%;
+    height: 250px;
+}
+@media screen and (max-width:768px) {
+    .faisal img{
+        width: 100%;
+        position: relative;
+        left: 60px;
+    }
+}
+@media screen and (max-width:480px) {
+    .faisal img{
+        width: 100%;
+    }
+}
+.op h1.four{
+    color: white;
+}
+.op p.nine{
+    color: white;
+    font-size: 11px;
+}
+.arr{
+    width: 120px;
+    height: 40px;
+    text-align: center;
+    border-radius: 50%;
+    background-color: yellow;
+    position: relative;
+    top: 230px;
+    right: 400px;
+    padding-top: 8px;
+}
+.arr:hover{
+    background-color: black;
+    color: white;
+}
+main{
+    width: 100%;
+    height: 700px;
+    background-color: #EED26E;
+} 
+@media screen and (max-width:768px) {
+    main{
+        height: 1050px;
+    }
+}
+@media screen and (max-width:480px) {
+    main{
+        height: 1120px;
+    }
+}
+main .first{
+    width: 95%;
+    height: 600px;
+    background-color: #EED26E;
+    margin: 4rem 1.5rem 0 1rem;
+    position: relative;
+    top: 3rem;
+      border: 1px solid black;
+    padding-top:1rem;
+    padding-left: 10px;
+    text-align: start;
+} 
+@media screen and (max-width:768px) {
+    main .first{
+        height: 980px;
+    }
+}
+@media screen and (max-width:480px) {
+    main .first{
+        height: 1030px;
+    }
+}
+main .first .second{
+    width: 93%;
+    height: 170px;
+    border: 1px solid black;
+    background-color: #EED26E;
+    margin: 1rem;
+    position: relative;
+    bottom: rem;
+    padding-top: 1rem;
+    font-size: 13px;
+}
+@media screen and (max-width:768px) {
+    main .first .second{
+        height: 200px;
+        font-size: 10px;
+    }
+}
+@media screen and (max-width:480px) {
+    main .first .second{
+        height: 200px;
+        font-size: 9px;
+    }
+}
+main .first .second h1.five{
+    font-size: 26px;
+    font-weight: bolder;
+}
+@media screen and (maxa-width:768px) {
+    main .first .second h1.five{
+        font-size: 20px;
+        font-weight: 600;
+    }
+}
+@media screen and (maxa-width:480px) {
+    main .first .second h1.five{
+        font-size: 17px;
+        font-weight: bold;
+    }
+}
+main .first p{
+    font-size: 12px;
+}
+main .first .boxes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+@media screen and (max-width:768px){
+    main .first .boxes{
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+}
+@media screen and (max-width:480px){
+    main .first .boxes{
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+}
+main .first .boxes .box{
+    width: 40%;
+    height: 130px;
+    border: 1px solid black;
+    padding-top: 10px;
+}
+@media screen and (max-width:768px){
+    main .first .boxes .box{
+        width: 80%;
+        height: 130px;
+    }
+}
+@media screen and (max-width:480px){
+    main .first .boxes .box{
+        width: 90%;
+        height: 140px;
+    }
+}
+.head{
+    width: 100%;
+    height: 1000px;
+    background-color:  #1C2D37;
+    color: white;
+}
+@media screen and (max-width:768px) {
+    .head{
+        height: 1350px;
+    }
+}
+@media screen and (max-width:480px) {
+    .head{
+        height: 1400px;
+    }
+}
+.head .az{
+    display: flex;
+    padding-top: 4rem;
+    gap: 22rem;
+    color: white;
+}
+@media screen and (max-width:768px) {
+    .head .az{
+    flex-direction: column;
+    gap: 1rem;
+    }
+}
+@media screen and (max-width:480px) {
+    .head .az{
+    flex-direction: column;
+    gap: 1rem;
+    }
+}
+.az button.two{
+    border: none;
+    outline: none;
+    background-color: #EED26E;
+    width: 150px;
+    height: 40px;
+    border-radius: 10px 5px 4px 1px;
+    transition: 1s ease-in-out;
+}
+@media screen and (max-width:768px) {
+    .az button.two{
+        width: 120px;
+        font-size: 10px;
+        height: 30px;
+        margin-left: 3rem;
+    }
+}
+@media screen and (max-width:480px) {
+    .az button.two{
+        width: 110px;
+        height: 20px;
+        margin-left: 4rem;
+    }
+}
+.az button.two:hover{
+    border-radius: 25px;
+}
+.in{
+padding-left: 20px;
+font-size: 12px;
+}
+.in h1.six{
+    font-size: 42px;
+}
+@media screen and (max-width:768px) {
+    .in h1.six{
+        font-size: 30px;
+    }
+}
+@media screen and (max-width:480px) {
+    .in h1.six{
+        font-size: 20px;
+    }
+}
+.head .perf{
+    display: flex;
+    text-align: start;
+    gap: 3rem;
+}
+@media screen and (max-width:768px) {
+    .head .perf{
+        flex-direction: column;
+        margin-top: 1rem;
+        gap: 1rem;
+        padding-left: 1rem;
+    }
+}
+@media screen and (max-width:480px) {
+    .head .perf{
+        flex-direction: column;
+        margin-top: 1rem;
+        gap: 1.2rem;
+        padding-left: 1rem;
+    }
+}
+.korus h4.two{
+    font-size: medium;
+}
+.korus h4.two:hover{
+    color: #EED26E;
+}
+.korus p.eighte{
+    font-size: 11px;
+    color: grey;
+}
+ .head .perf img{
+    width: 400px;
+    height: 250px;
+    border-radius: 0 20px 0 0;
+    transition: 1s ease-in;
+}
+@media screen and (max-width:768px) {
+    .head .perf img{
+        width: 300px;
+        height: 230px;
+    }
+}
+@media screen and (max-width:768px) {
+    .head .perf img{
+        width: 280px;
+        height: 210px;
+    }
+}
+.head .perf img:hover{
+    transform: scale(1.1);
+}
+/* client */
+.client{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    background-color: aliceblue;
+    padding-top: 4rem;
+}
+@media screen and (max-width:768px) {
+    .client{
+        flex-direction: column;
+        height: 550px;
+    }
+}
+@media screen and (max-width:480px) {
+    .client{
+        flex-direction: column;
+        height: 610px;
+    }
+}
+.client .rev{
+padding: 2rem;
+font-size: 12px;
+}
+.client .rev i{
+    color: rgb(240, 174, 7);
+padding-right: 4px;
+}
+.client img{
+    border-radius: 50%;
+}
+@media screen and (max-width:768px) {
+    .client img{
+      width: 250px;
+      height: 250px;
+      margin-left: 2rem;
+    }
+}
+@media screen and (max-width:480px) {
+    .client img{
+      width: 200px;
+      height: 200px;
+      margin-left: 2rem;
+    }
+}
+.last{
+    width: 100%;
+    height: 240px;
+    background-color: #1C2D37;
+    display: flex;
+    color: white;
+    padding-top: 3rem;
+    padding-left: 10px;
+}
+@media screen and (max-width:768px){
+    .last{
+        flex-direction: column;
+        height: 340px;
+    }
+}
+@media screen and (max-width:480px){
+    .last{
+        flex-direction: column;
+        height: 400px;
+    }
+}
+.last img{
+    position: relative;
+    bottom: 40%;
+}
+@media screen and (max-width:768px){
+    .last img{
+ width: 260px;
+ height: 200px;
+ position: relative;
+ top: 6%;
+    }
+}@media screen and (max-width:480px){
+    .last img{
+ width: 200px;
+ height: 150px;
+ position: relative;
+ top: 5%;
+    }
+}
+footer{
+    width: 100%;
+    height: 300px;
+    background-color: #A4B5BA;
+    border-radius: 10px;
+}
+@media screen and (max-width:768px) {
+    footer{
+        height: 1050px;
+    }
+}
+@media screen and (max-width:480px) {
+    footer{
+        height: 1150px;
+    }
+}
+footer .foots{
+    display: flex;
+    gap: 10px;
+    margin-top: 3rem;
+}
+@media screen and (max-width:768px) {
+    footer .foots{
+        flex-direction: column;
+        margin-left: 8rem;
+    }
+}
+@media screen and (max-width:480px) {
+    footer .foots{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+footer .foots .foot{
+    width: 22%;
+    height: 280px;
+    font-size: 12px;
+    text-align: start;
+}
+@media screen and (max-width:768px) {
+    footer .foots .foot{
+     width: 60%;
+    }
+}
+@media screen and (max-width:480px) {
+    footer .foots .foot{
+     width: 90%;
+    }
+}
+footer .foots .foot1.foot img{
+    width: 120px;
+}
+ footer .foots .foot1.foot .link span.tw i {
+    color: rgb(17, 23, 37);
+} 
+ footer .foots .foot1.foot .link span.th i {
+    color: rgb(93, 235, 91);
+}
+ footer .foots .foot1.foot .link span.fo i {
+    color: rgb(230, 7, 67);
+} 
+footer .foots .foot1.foot .link i{
+font-size: large;
+cursor: pointer;
+}
+footer .foots .foot p.th i{
+    font-size: 8px;
+}
+footer .foots .foot2.foot p.th i ,
+footer .foots .foot3.foot p.th i {
+    margin-right: 4px;
+}
+footer .foots .foot2.foot i:hover,
+footer .foots .foot3.foot i:hover{
+animation: hint 1s linear 0s infinite normal;
+}
+@keyframes hint{
+    from{
+        transform: translateX(0px);
+    }
+    to{
+        transform: translateX(3px);
+    }
+}
